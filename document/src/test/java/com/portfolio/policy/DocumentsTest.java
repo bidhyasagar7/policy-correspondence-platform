@@ -1,0 +1,1 @@
+package com.portfolio.policy;import org.junit.jupiter.api.Test;import static org.junit.jupiter.api.Assertions.*;class DocumentsTest{@Test void createsPdf()throws Exception{assertTrue(new String(Documents.pdf("Test letter"),0,4).equals("%PDF"));}}
